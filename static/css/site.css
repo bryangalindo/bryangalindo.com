@@ -176,6 +176,7 @@ a.plain { color: #000; }
 
 /* Notes */
 .icon-bar { align-items: center; }
+.icon-bar a { display: inline-flex; align-items: center; line-height: 1; }
 .notes-nav { font-weight: 600; text-decoration: none; margin-right: auto; }
 .notes-nav:hover { text-decoration: underline; }
 .notes-page { padding-top: 2.5rem; padding-bottom: 3rem; }
