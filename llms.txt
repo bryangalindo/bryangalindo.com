@@ -26,7 +26,8 @@
 
 - Bryan writes short notes on working with people: tips and tricks from the corporate and remote-work world.
 - Notes index: https://bryangalindo.com/notes
-- "Keep all your work in Jira" (Dec 18, 2026): Jira is your audit trail, Slack gets lost; with the Atlassian MCP your agent can comment, update epics, label, transition, create, sprint, and link tickets. https://bryangalindo.com/notes/keep-all-your-work-in-jira
+- "The Atlassian MCP is very good" (Dec 18, 2026): The Atlassian MCP makes Jira easy; your agent can comment, update epics, add labels and components, transition and create tickets, add them to a sprint, and link them. https://bryangalindo.com/notes/the-atlassian-mcp-is-very-good
+- "Keep all your work in Jira" (Dec 18, 2026): Jira is your audit trail, Slack gets lost; Jira shows what you did and where your time goes. https://bryangalindo.com/notes/keep-all-your-work-in-jira
 - "Connect as many tools as you can to your AI agent" (Dec 18, 2026): safely connect productivity tools (Gmail, Calendar, Plaid) and work tools (GitHub, Jira, Databricks) to Claude Code, Muse, Gemini, or any agent, then ask it to do your work. https://bryangalindo.com/notes/connect-your-tools-to-your-ai-agent
 - "Get buy-in one person at a time" (Dec 18, 2026): do not debut a proposal to the whole group; start with one person, get their feedback, adjust, then repeat. https://bryangalindo.com/notes/get-buy-in-one-person-at-a-time
 - "Remote relationships are built in small deposits" (Dec 18, 2026): share the article, send the meme, say happy birthday, say thank you, do the small favor. https://bryangalindo.com/notes/remote-relationships-small-deposits
