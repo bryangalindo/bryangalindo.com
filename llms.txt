@@ -38,7 +38,7 @@
 
 ## Quotes
 
-- Quotes Bryan likes and tries to work by, Kent Beck: "Make it work, make it right, make it fast." Phil Karlton: "There are only two hard things in Computer Science: cache invalidation and naming things." https://bryangalindo.com/quotes
+- Quotes Bryan likes and tries to work by, Kent Beck: "Make it work, make it right, make it fast." Phil Karlton: "There are only two hard things in Computer Science: cache invalidation and naming things." Donald Knuth: "Premature optimization is the root of all evil." https://bryangalindo.com/quotes
 
 ## Links
 
