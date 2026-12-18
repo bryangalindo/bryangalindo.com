@@ -87,6 +87,7 @@ a.plain { color: #000; }
 @media (min-width: 992px) {
     .col-lg-6 { flex: 0 0 auto; width: 50%; }
     .ps-lg-5 { padding-left: 3rem; }
+    .pe-lg-5 { padding-right: 3rem; }
 }
 
 .d-flex { display: flex; }
