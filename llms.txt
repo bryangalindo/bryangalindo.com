@@ -26,6 +26,7 @@
 
 - Bryan writes short notes on working with people: tips and tricks from the corporate and remote-work world.
 - Notes index: https://bryangalindo.com/notes
+- "How to scale yourself" (Dec 18, 2026): Write documentation, Claude skills, and scripts; keep instructions clear, up to date, and pinned where people can find them, so repeat questions get a wiki link. https://bryangalindo.com/notes/how-to-scale-yourself
 - "Run the humanizer skill on your AI generated text" (Dec 18, 2026): Obviously AI generated responses change how people perceive you and your work; studies of 261 and 547 people found AI involvement lowered perceived trustworthiness, competence, and authenticity. Run the humanizer skill (github.com/blader/humanizer) before sending. https://bryangalindo.com/notes/run-the-humanizer-on-your-ai-generated-text
 - "How to avoid committing to work in real time" (Dec 18, 2026): For any new request or idea, write down notes, ask questions where they can see you, then ticket it into your backlog; if it matters they will follow up. https://bryangalindo.com/notes/how-to-avoid-committing-to-work-in-real-time
 - "The Atlassian MCP is very good" (Dec 18, 2026): The Atlassian MCP makes Jira easy; your agent can comment, update epics, add labels and components, transition and create tickets, add them to a sprint, and link them. https://bryangalindo.com/notes/the-atlassian-mcp-is-very-good
