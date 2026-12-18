@@ -177,8 +177,9 @@ a.plain { color: #000; }
 /* Notes */
 .icon-bar { align-items: center; }
 .icon-bar a { display: inline-flex; align-items: center; line-height: 1; }
-.notes-nav { font-weight: 600; text-decoration: none; margin-right: auto; }
-.notes-nav:hover { text-decoration: underline; }
+.notes-nav, .quotes-nav { font-weight: 600; text-decoration: none; }
+.quotes-nav { margin-right: auto; }
+.notes-nav:hover, .quotes-nav:hover { text-decoration: underline; }
 .notes-page { padding-top: 2.5rem; padding-bottom: 3rem; }
 .notes-top { margin-bottom: 2rem; font-weight: 600; }
 .notes-top a { text-decoration: none; }
@@ -196,3 +197,7 @@ a.plain { color: #000; }
 .note-title a:hover { text-decoration: underline; }
 .note-summary { color: #495057; margin-bottom: 0; }
 .note-footer { margin-top: 2.5rem; padding-top: 1.1rem; border-top: 1px solid #e4e4e4; }
+
+.quotes-list blockquote { margin: 0; }
+.quotes-list blockquote p { font-size: 1.25rem; line-height: 1.5; margin-bottom: 0.5rem; }
+.quotes-list blockquote footer { color: #6c757d; }

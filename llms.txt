@@ -36,11 +36,16 @@
 - "Get buy-in one person at a time" (Dec 18, 2026): do not debut a proposal to the whole group; start with one person, get their feedback, adjust, then repeat. https://bryangalindo.com/notes/get-buy-in-one-person-at-a-time
 - "Remote relationships are built in small deposits" (Dec 18, 2026): share the article, send the meme, say happy birthday, say thank you, do the small favor. https://bryangalindo.com/notes/remote-relationships-small-deposits
 
+## Quotes
+
+- Quotes Bryan likes and tries to work by, starting with Kent Beck: "Make it work, make it right, make it fast." https://bryangalindo.com/quotes
+
 ## Links
 
 - Personal website: https://bryangalindo.com/
 - Automation consulting: https://bryangalindo.com/automation
 - Notes: https://bryangalindo.com/notes
+- Quotes: https://bryangalindo.com/quotes
 - GitHub: https://github.com/bryangalindo
 - LinkedIn: https://www.linkedin.com/in/bryangalindo
 - Concrete: https://getconcrete.io/
