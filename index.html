@@ -303,7 +303,7 @@ a.plain { color: #000; }
                         <source src="static/img/hero-animation.v1.mp4" type="video/mp4">
                     </video>
                     <script>
-                        (function(){var v=document.getElementById('hero-video');if(!v)return;if(!v.canPlayType('video/mp4')){var s=v.querySelector('source');if(s){s.src='static/img/hero-animation.v1.webm';s.type='video/webm';v.load();}}function tryPlay(){if(document.hidden||!v.paused)return;var p;try{p=v.play();}catch(e){}if(p&&p.catch)p.catch(function(){});}v.addEventListener('click',tryPlay);document.addEventListener('visibilitychange',tryPlay);setTimeout(tryPlay,300);})();
+                        (function(){var v=document.getElementById('hero-video');if(!v)return;function showStatic(){var img=document.createElement('img');img.src=v.getAttribute('poster');img.alt=v.getAttribute('aria-label')||'';img.className=v.className;img.width=v.getAttribute('width');img.height=v.getAttribute('height');v.replaceWith(img);}if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){showStatic();return;}if(navigator.connection&&navigator.connection.saveData){showStatic();return;}if(!v.canPlayType('video/mp4')){var s=v.querySelector('source');if(s){s.src='static/img/hero-animation.v1.webm';s.type='video/webm';v.load();}}var p;try{p=v.play();}catch(e){showStatic();return;}if(p&&p.catch)p.catch(showStatic);})();
                     </script>
                     <figcaption class="figure-caption text-center">Figure 1: Me</figcaption>
                 </figure>
