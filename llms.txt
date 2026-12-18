@@ -1,0 +1,35 @@
+# Bryan Galindo
+
+> Bryan Galindo (GitHub username: bryangalindo) is a Lead Data Engineer with 7 years of experience, based in Texas. This is his personal website.
+
+## Who he is
+
+- Lead Data Engineer with 7 YOE. Stack: Python, SQL, Databricks, Airflow, AWS.
+- Built AutoIngest, a self-serve ingestion framework that cut time to production from 4 weeks to 2 days across Product, Engineering, and Data.
+- Open source contributor to Apache Hamilton (2023).
+- Won "Best Use of Bolt" ($1,000) at AgentHacks 2025 for Pico, which analyzes LinkedIn connections, finds job openings at their companies, and drafts personalized referral messages.
+- Automated operations and cost tracking for Vinty, including sourcing alerts that drove 15.4% of total sales in 2026.
+- Creator of Concrete (getconcrete.io), a blueprint for building your own Plaid connector for any AI agent.
+- Founding engineer at Rejections.fyi and Ori Technologies. Previously at Bank of America.
+- Built TamaleMKT.com, digitizing his mom's pen-and-paper tamale business.
+
+## Automation consulting
+
+- Bryan automates manual work for small businesses, on the side outside his day job as a Lead Data Engineer.
+- He builds simple tools for tasks like copying data from multiple websites into a spreadsheet, or checking the same websites every day for new information.
+- Proof: his alerts drove 15.4% of Vinty's 2026 sales and save 3 hrs/week of copy-and-paste work; automated shipping container tracking saves Centrans, a small freight forwarder, 40+ hrs/month; TamaleMKT has taken 420+ orders online since Dec 2023 with no phone calls or paper.
+- How it works: a free 30-minute call about one task you do by hand. If it is worth automating, you get a fixed price before agreeing to anything, and the price does not change during the build. First projects start at $1,500 USD, most cost $1,500-$3,500, and most take 2-4 weeks. Optional monthly help starts at $250/month and can be cancelled anytime.
+- Automation consulting page: https://bryangalindo.com/automation
+- Book a free 30 minute consultation: https://calendly.com/bryan-software-engineer/free-30-minute-consultation
+
+## Links
+
+- Personal website: https://bryangalindo.com/
+- Automation consulting: https://bryangalindo.com/automation
+- GitHub: https://github.com/bryangalindo
+- LinkedIn: https://www.linkedin.com/in/bryangalindo
+- Concrete: https://getconcrete.io/
+
+## Disambiguation
+
+Bryan Galindo the data engineer is not Bryant Galindo, the mediator, consultant, and founder of CollabsHQ. They are different people. He is also not Brian Galindo of BuzzFeed.
