@@ -173,3 +173,25 @@ a.plain { color: #000; }
     .sticky-cta.show { transform: none; }
     .sticky-cta a { display: block; padding: 0.75rem; border-radius: 0.4rem; font-weight: 600; }
 }
+
+/* Notes */
+.icon-bar { align-items: center; }
+.notes-nav { font-weight: 600; text-decoration: none; }
+.notes-nav:hover { text-decoration: underline; }
+.notes-page { padding-top: 2.5rem; padding-bottom: 3rem; }
+.notes-top { margin-bottom: 2rem; font-weight: 600; }
+.notes-top a { text-decoration: none; }
+.notes-top a:hover { text-decoration: underline; }
+.notes-page h1 { margin-bottom: 0.75rem; }
+.notes-page article p, .notes-page article li { line-height: 1.65; }
+.notes-page article ul, .notes-page article ol { padding-left: 1.25rem; }
+.notes-page article li { margin-bottom: 0.6rem; }
+.notes-toc { list-style: none; padding-left: 0; margin-top: 2.5rem; }
+.notes-toc li { padding: 1.1rem 0; border-top: 1px solid #e4e4e4; }
+.notes-toc li:last-child { border-bottom: 1px solid #e4e4e4; }
+.note-date { color: #6c757d; font-size: 0.9rem; margin-bottom: 0.25rem; }
+.note-title { font-size: 1.2rem; font-weight: 600; margin-bottom: 0.25rem; }
+.note-title a { color: #000; text-decoration: none; }
+.note-title a:hover { text-decoration: underline; }
+.note-summary { color: #495057; margin-bottom: 0; }
+.note-footer { margin-top: 2.5rem; padding-top: 1.1rem; border-top: 1px solid #e4e4e4; }
