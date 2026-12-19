@@ -159,6 +159,9 @@ a.plain { color: #000; }
 .figure-caption { font-size: 0.875em; color: #6c757d; }
 .img-fluid { max-width: 100%; height: auto; }
 .hero-video { padding: 0.5rem; }
+.hero-wrap { position: relative; display: block; }
+.hero-wrap video { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.25s ease; }
+.hero-wrap video.playing { opacity: 1; }
 
 .lead { font-size: 1.25rem; font-weight: 300; }
 .text-center { text-align: center; }
@@ -272,7 +275,7 @@ a.plain { color: #000; }
     <link rel="canonical" href="https://bryangalindo.com/" />
     <script type="speculationrules">
     {"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/automation"}}]},"eagerness":"moderate"}],
-     "prefetch":[{"where":{"href_matches":"/*"},"eagerness":"eager"}]}
+     "prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
     </script>
 </head>
 <body>
@@ -302,9 +305,9 @@ a.plain { color: #000; }
         <div class="row align-items-center justify-content-center">
             <div class="col-12 mx-auto col-md-4 order-md-2 col-lg-6">
                 <figure class="figure pb-4">
-                    <picture><source media="(max-width: 767px)" srcset="static/img/hero-poster-mobile.v1.webp"><img id="hero-poster" class="figure-img img-fluid hero-video" width="808" height="606" src="static/img/hero-poster.v2.webp" alt="Animated illustration of Bryan working at his desk, sipping coffee while his orange cat grooms itself" fetchpriority="high"></picture>
+                    <span class="hero-wrap"><picture><source media="(max-width: 767px)" srcset="static/img/hero-poster-mobile.v1.webp"><img id="hero-poster" class="figure-img img-fluid hero-video" width="808" height="606" src="static/img/hero-poster.v2.webp" alt="Animated illustration of Bryan working at his desk, sipping coffee while his orange cat grooms itself" fetchpriority="high"></picture></span>
                     <script>
-                        (function(){var img=document.getElementById('hero-poster');if(!img)return;if(navigator.connection&&navigator.connection.saveData)return;var done=false;function swap(){if(done)return;done=true;var v=document.createElement('video');v.id='hero-video';v.className=img.className;v.width=808;v.height=606;v.loop=true;v.muted=true;v.defaultMuted=true;v.autoplay=true;v.setAttribute('muted','');v.setAttribute('autoplay','');v.setAttribute('playsinline','');v.setAttribute('preload','auto');v.setAttribute('aria-label',img.alt);v.poster=img.currentSrc||img.src;var s=document.createElement('source');var small=window.matchMedia&&window.matchMedia('(max-width: 767px)').matches;s.src=small?'static/img/hero-animation-mobile.v1.mp4':'static/img/hero-animation.v1.mp4';s.type='video/mp4';v.appendChild(s);(img.parentElement&&img.parentElement.tagName==='PICTURE'?img.parentElement:img).replaceWith(v);var p;try{p=v.play();}catch(e){return;}if(p&&p.catch)p.catch(function(){v.addEventListener('click',function(){v.play();},{once:true});});}function idle(){if(window.requestIdleCallback)requestIdleCallback(swap,{timeout:500});else setTimeout(swap,0);}if(document.readyState==='complete')idle();else window.addEventListener('load',idle);setTimeout(swap,1500);})();
+                        (function(){var img=document.getElementById('hero-poster');if(!img)return;if(navigator.connection&&navigator.connection.saveData)return;var wrap=img.closest('.hero-wrap');if(!wrap)return;var done=false;function swap(){if(done)return;done=true;var v=document.createElement('video');v.id='hero-video';v.className=img.className;v.width=808;v.height=606;v.loop=true;v.muted=true;v.defaultMuted=true;v.autoplay=true;v.setAttribute('muted','');v.setAttribute('autoplay','');v.setAttribute('playsinline','');v.setAttribute('preload','auto');v.setAttribute('aria-label',img.alt);var s=document.createElement('source');var small=window.matchMedia&&window.matchMedia('(max-width: 767px)').matches;s.src=small?'static/img/hero-animation-mobile.v1.mp4':'static/img/hero-animation.v1.mp4';s.type='video/mp4';v.appendChild(s);wrap.appendChild(v);v.addEventListener('playing',function(){v.classList.add('playing');setTimeout(function(){var p=wrap.querySelector('picture');if(p)p.remove();},400);},{once:true});var p;try{p=v.play();}catch(e){return;}if(p&&p.catch)p.catch(function(){wrap.addEventListener('click',function(){v.play();},{once:true});});}function idle(){if(window.requestIdleCallback)requestIdleCallback(swap,{timeout:500});else setTimeout(swap,0);}if(document.readyState==='complete')idle();else window.addEventListener('load',idle);setTimeout(swap,1500);})();
                     </script>
                     <figcaption class="figure-caption text-center">Figure 1: Me</figcaption>
                 </figure>
