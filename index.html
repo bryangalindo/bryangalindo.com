@@ -301,7 +301,7 @@ a.plain { color: #000; }
                         <source src="static/img/hero-animation-av1.v1.mp4" type='video/mp4; codecs="av01.0.04M.10"'>
                         <source src="static/img/hero-animation.v2.mp4" type='video/mp4; codecs="avc1.640029"'>
                     </video>
-                    <script>(function(){var v=document.getElementById('hero-video'),c=navigator.connection;if(v&&c&&c.saveData){v.removeAttribute('autoplay');v.preload='none';v.pause();}})();</script>
+                    <script>(function(){var v=document.getElementById('hero-video');if(!v)return;function poster(){var i=document.createElement('img');i.src=v.poster;i.alt=v.getAttribute('aria-label')||'';i.className=v.className;i.width=v.getAttribute('width');i.height=v.getAttribute('height');v.replaceWith(i);}var c=navigator.connection;if(c&&c.saveData){poster();return;}var p;try{p=v.play();}catch(e){poster();return;}if(p&&p.catch)p.catch(function(e){if(e&&e.name==='NotAllowedError')poster();});})();</script>
                     <figcaption class="figure-caption text-center">Figure 1: Me</figcaption>
                 </figure>
             </div>
