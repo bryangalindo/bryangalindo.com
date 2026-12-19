@@ -11,9 +11,6 @@
     <meta property="og:description" content="I build tools that help small business owners save time (3+ hrs/week) and sell more (15.4% of Vinty's sales). Ex-Bank of America. Python, SQL, AWS.">
     <meta property="og:image" content="https://bryangalindo.com/static/img/hero-poster.v1.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bryan Galindo - Lead Data Engineer | Small Business Automation">
-    <meta name="twitter:description" content="I build tools that help small business owners save time (3+ hrs/week) and sell more (15.4% of Vinty's sales). Ex-Bank of America. Python, SQL, AWS.">
-    <meta name="twitter:image" content="https://bryangalindo.com/static/img/hero-poster.v1.jpg">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -266,13 +263,10 @@ a.plain { color: #000; }
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="preload" as="image" href="static/img/hero-poster-mobile.v1.webp" media="(max-width: 767px)" fetchpriority="high">
     <link rel="preload" as="image" href="static/img/hero-poster.v2.webp" media="(min-width: 768px)" fetchpriority="high">
-    <link rel="preload" as="video" type="video/mp4" href="static/img/hero-animation-mobile.v1.mp4" media="(max-width: 767px)" fetchpriority="low">
-    <link rel="preload" as="video" type="video/mp4" href="static/img/hero-animation.v1.mp4" media="(min-width: 768px)" fetchpriority="low">
     <title>Bryan Galindo - Lead Data Engineer | Small Business Automation</title>
     <link rel="canonical" href="https://bryangalindo.com/" />
     <script type="speculationrules">
-    {"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/automation"}}]},"eagerness":"moderate"}],
-     "prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}
+    {"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/automation"}}]},"eagerness":"moderate"}]}
     </script>
 </head>
 <body>
@@ -302,11 +296,12 @@ a.plain { color: #000; }
         <div class="row align-items-center justify-content-center">
             <div class="col-12 mx-auto col-md-4 order-md-2 col-lg-6">
                 <figure class="figure pb-4">
-                    <video id="hero-video" class="figure-img img-fluid hero-video" width="808" height="606" loop autoplay muted playsinline preload="auto" poster="static/img/hero-poster.v2.webp" aria-label="Animated illustration of Bryan working at his desk, sipping coffee while his orange cat grooms itself">
+                    <video id="hero-video" class="figure-img img-fluid hero-video" width="808" height="606" loop muted playsinline preload="none" poster="static/img/hero-poster.v2.webp" aria-label="Animated illustration of Bryan working at his desk, sipping coffee while his orange cat grooms itself">
+                        <source src="static/img/hero-animation-mobile.v1.mp4" type="video/mp4" media="(max-width: 767px)">
                         <source src="static/img/hero-animation.v1.mp4" type="video/mp4">
                     </video>
                     <script>
-                        (function(){var v=document.getElementById('hero-video');if(!v)return;if(navigator.connection&&navigator.connection.saveData){v.removeAttribute('autoplay');v.preload='none';v.pause();return;}if(window.matchMedia&&window.matchMedia('(max-width: 767px)').matches){v.poster='static/img/hero-poster-mobile.v1.webp';v.querySelector('source').src='static/img/hero-animation-mobile.v1.mp4';v.load();}})();
+                        (function(){var v=document.getElementById('hero-video');if(!v)return;if(window.matchMedia&&window.matchMedia('(max-width: 767px)').matches)v.poster='static/img/hero-poster-mobile.v1.webp';if(navigator.connection&&navigator.connection.saveData)return;v.play().catch(function(){});})();
                     </script>
                     <figcaption class="figure-caption text-center">Figure 1: Me</figcaption>
                 </figure>
