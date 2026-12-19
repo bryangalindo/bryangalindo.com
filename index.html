@@ -159,9 +159,6 @@ a.plain { color: #000; }
 .figure-caption { font-size: 0.875em; color: #6c757d; }
 .img-fluid { max-width: 100%; height: auto; }
 .hero-video { padding: 0.5rem; }
-.hero-wrap { position: relative; display: block; aspect-ratio: 808 / 606; }
-.hero-wrap video { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.25s ease; }
-.hero-wrap video.playing { opacity: 1; }
 
 .lead { font-size: 1.25rem; font-weight: 300; }
 .text-center { text-align: center; }
@@ -305,9 +302,11 @@ a.plain { color: #000; }
         <div class="row align-items-center justify-content-center">
             <div class="col-12 mx-auto col-md-4 order-md-2 col-lg-6">
                 <figure class="figure pb-4">
-                    <span class="hero-wrap"><picture><source media="(max-width: 767px)" srcset="static/img/hero-poster-mobile.v1.webp"><img id="hero-poster" class="figure-img img-fluid hero-video" width="808" height="606" src="static/img/hero-poster.v2.webp" alt="Animated illustration of Bryan working at his desk, sipping coffee while his orange cat grooms itself" fetchpriority="high"></picture></span>
+                    <video id="hero-video" class="figure-img img-fluid hero-video" width="808" height="606" loop autoplay muted playsinline preload="auto" poster="static/img/hero-poster.v2.webp" aria-label="Animated illustration of Bryan working at his desk, sipping coffee while his orange cat grooms itself">
+                        <source src="static/img/hero-animation.v1.mp4" type="video/mp4">
+                    </video>
                     <script>
-                        (function(){var img=document.getElementById('hero-poster');if(!img)return;if(navigator.connection&&navigator.connection.saveData)return;var wrap=img.closest('.hero-wrap');if(!wrap)return;var done=false;function swap(){if(done)return;done=true;var v=document.createElement('video');v.id='hero-video';v.className=img.className;v.width=808;v.height=606;v.loop=true;v.muted=true;v.defaultMuted=true;v.autoplay=true;v.setAttribute('muted','');v.setAttribute('autoplay','');v.setAttribute('playsinline','');v.setAttribute('preload','auto');v.setAttribute('aria-label',img.alt);var s=document.createElement('source');var small=window.matchMedia&&window.matchMedia('(max-width: 767px)').matches;s.src=small?'static/img/hero-animation-mobile.v1.mp4':'static/img/hero-animation.v1.mp4';s.type='video/mp4';v.appendChild(s);wrap.appendChild(v);v.addEventListener('playing',function(){v.classList.add('playing');},{once:true});var p;try{p=v.play();}catch(e){return;}if(p&&p.catch)p.catch(function(){wrap.addEventListener('click',function(){v.play();},{once:true});});}function idle(){if(window.requestIdleCallback)requestIdleCallback(swap,{timeout:500});else setTimeout(swap,0);}if(document.readyState==='complete')idle();else window.addEventListener('load',idle);setTimeout(swap,1500);})();
+                        (function(){var v=document.getElementById('hero-video');if(!v)return;if(navigator.connection&&navigator.connection.saveData){v.removeAttribute('autoplay');v.preload='none';v.pause();return;}if(window.matchMedia&&window.matchMedia('(max-width: 767px)').matches){v.poster='static/img/hero-poster-mobile.v1.webp';v.querySelector('source').src='static/img/hero-animation-mobile.v1.mp4';v.load();}})();
                     </script>
                     <figcaption class="figure-caption text-center">Figure 1: Me</figcaption>
                 </figure>
